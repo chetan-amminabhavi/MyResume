@@ -5,7 +5,7 @@
 Network Engineer | CCNA Certified, with experience in Cisco routing & switching, Meraki SD-WAN, wireless, firewalls and network automation.
 
 ## Also check out
-- 🧪 [Network Labs](https://github.com/chetan-amminabhavi/Network-labs): hands-on networking labs
+- 🧪 [Network Projects](https://github.com/chetan-amminabhavi/Network-labs): hands-on networking labs
 - 📘 [Network Engineer Interview Prep](https://github.com/chetan-amminabhavi/Network-engineer-interview-prep): structured interview notes
 
 ## Connect
